@@ -1,0 +1,99 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css");
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+
+
+.desktop-measurements {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mobile-measurements {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+
+    .desktop-measurements {
+        display: none;
+    }
+
+    .mobile-measurements {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        padding: 5px;
+    }
+
+    .measurement-card {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    }
+
+    .measurement-card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .measurement-card-header h5 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 4px;
+    }
+
+    .measurement-card-header span {
+        color: #777;
+        font-size: 13px;
+    }
+
+    .customer-id {
+        background: #e9efff;
+        color: #3454a1 !important;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-weight: 600;
+    }
+
+    .measurement-section {
+        padding: 12px 0;
+        border-top: 1px solid #eee;
+    }
+
+    .measurement-section h6 {
+        font-size: 13px;
+        font-weight: 700;
+        color: #555;
+        margin-bottom: 6px;
+    }
+
+    .measurement-section p {
+        font-size: 14px;
+        color: #333;
+        margin: 0;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .measurement-actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .measurement-actions button {
+        flex: 1;
+    }
+
+    .measurement-edit-form label {
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+}
