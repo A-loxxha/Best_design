@@ -7,5 +7,4 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: "/Best_Design/",
 })
